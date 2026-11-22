@@ -6,6 +6,7 @@ A curated list of awesome Three.js visual effects (VFX) — shaders, post-proces
 
 ## Contents
 
+- [Choosing Resources](#choosing-resources)
 - [Shaders & Materials](#shaders--materials)
 - [Noise & Procedural Generation](#noise--procedural-generation)
 - [Post-Processing Pipeline](#post-processing-pipeline)
@@ -30,12 +31,19 @@ A curated list of awesome Three.js visual effects (VFX) — shaders, post-proces
 - [React Three Fiber (R3F)](#react-three-fiber-r3f)
 - [XR & Immersive Experiences](#xr--immersive-experiences)
 - [WebGPU](#webgpu)
+- [Assets & Content Pipeline](#assets--content-pipeline)
+- [Color Management & HDR](#color-management--hdr)
+- [Accessibility & Resilience](#accessibility--resilience)
 - [Tools & Editors](#tools--editors)
 - [Performance & Debugging](#performance--debugging)
 - [Articles & Tutorials](#articles--tutorials)
 - [Inspiration & Community](#inspiration--community)
 
 ---
+
+## Choosing Resources
+
+The projects below vary in maintenance, licensing, browser support, and integration style. Before adopting one, check its latest release, license, supported Three.js version, and whether it targets vanilla Three.js, React Three Fiber, WebGL, or WebGPU. Prefer a small focused dependency when it meets your needs; profile effects on target devices and provide a reduced-effects or fallback path where appropriate. Links are starting points, not endorsements or guarantees of current compatibility.
 
 ## Shaders & Materials
 
@@ -53,6 +61,8 @@ A curated list of awesome Three.js visual effects (VFX) — shaders, post-proces
 - [simplex-noise](https://github.com/jwagner/simplex-noise.js) - Fast simplex noise for procedural generation.
 - [three-noise](https://github.com/FarazzShaikh/three-noise) - GPU-based noise functions for Three.js shaders.
 - [glsl-noise](https://github.com/jwagner/glsl-noise) - GLSL noise functions (Simplex, Perlin, Voronoi).
+- [The Book of Shaders](https://thebookofshaders.com/) - Interactive introduction to fragment shaders, patterns, noise, and color.
+- [lygia](https://github.com/patriciogonzalezvivo/lygia) - Modular shader functions for noise, color, shapes, and more.
 
 ## Post-Processing Pipeline
 
@@ -210,6 +220,29 @@ A curated list of awesome Three.js visual effects (VFX) — shaders, post-proces
 
 ---
 
+## Assets & Content Pipeline
+
+- [glTF](https://www.khronos.org/gltf/) - Khronos standard for efficient transmission of 3D scenes and assets.
+- [glTF Transform](https://gltf-transform.dev/) - Optimize, compress, and transform glTF assets for web delivery.
+- [KTX-Software](https://github.com/KhronosGroup/KTX-Software) - Create and inspect KTX 2.0 textures, including GPU-friendly Basis Universal compression.
+- [gltfpack](https://github.com/meshoptimizer/meshoptimizer) - Optimize glTF geometry and package assets for efficient rendering.
+- [Drei loaders](https://github.com/pmndrs/drei) - React Three Fiber helpers for loading models, textures, and other assets.
+
+## Color Management & HDR
+
+- [Three.js color management](https://threejs.org/manual/#en/color-management) - Understand working color spaces, output color spaces, and color conversions.
+- [Three.js tone mapping](https://threejs.org/docs/#api/en/constants/Renderer) - Renderer tone-mapping options for mapping high-dynamic-range lighting to displays.
+- [Poly Haven](https://polyhaven.com/) - CC0 HDRIs, textures, and 3D assets useful for lighting and look development; check individual asset details.
+- [OpenColorIO](https://opencolorio.org/) - Color management framework for consistent workflows across content creation tools.
+
+## Accessibility & Resilience
+
+- [WCAG 2.2](https://www.w3.org/TR/WCAG22/) - Accessibility guidance relevant to contrast, motion, and interaction.
+- [prefers-reduced-motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion) - Respect users who request reduced motion; offer a less animated experience.
+- [WebGL context loss](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/webglcontextlost_event) - Handle context loss and restore resources when rendering resumes.
+- [WebGL compatibility detection](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API) - Detect rendering support and provide a meaningful fallback when unavailable.
+- Keep important information and controls available outside the canvas, support keyboard interaction where applicable, and avoid relying on color or motion alone to communicate.
+
 ## Tools & Editors
 
 - [Theatre.js](https://github.com/theatre-js/theatre) - Motion design toolset with visual timeline editor.
@@ -225,6 +258,10 @@ A curated list of awesome Three.js visual effects (VFX) — shaders, post-proces
 ## Performance & Debugging
 
 - [Stats.js](https://github.com/mrdoob/stats.js/) - FPS, MS, and memory usage monitor.
+- [WebGL Best Practices (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/WebGL_best_practices) - Practical guidance for resource management and performance.
+- [WebGL Fundamentals](https://webglfundamentals.org/) - Clear explanations of WebGL concepts useful for diagnosing rendering issues.
+- [Drei performance helpers](https://github.com/pmndrs/drei) - R3F helpers such as adaptive performance and performance monitoring; see current documentation.
+- [Three.js cleanup guide](https://threejs.org/manual/#en/cleanup) - Dispose of geometries, materials, and textures to avoid GPU resource leaks.
 - [Spector.js](https://github.com/BabylonJS/Spector.js) - WebGL call inspector and debugger.
 - [Chrome DevTools WebGL Inspector](https://developer.chrome.com/docs/devtools/3d-view/) - Built-in WebGL debugging.
 - [three-mesh-bvh](https://github.com/gkjohnson/three-mesh-bvh) - Accelerated raycasting and spatial queries.
