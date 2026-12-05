@@ -55,6 +55,7 @@ The projects below vary in maintenance, licensing, browser support, and integrat
 - [three-shader-material-plus](https://github.com/makio-ma/three-shader-material-plus) - Extended shader materials with built-in lighting and shadow support.
 - [lygia](https://github.com/patriciogonzalezvivo/lygia) - Live-coding GLSL shader library with 200+ functions for Three.js shaders.
 - [three-stdlib](https://github.com/pmndrs/three-stdlib) - Stand-alone Three.js utilities, shaders, and post-processing adapted from the official examples.
+- [ShaderDrop Free](https://github.com/spleyapp/shaderdrop-free) - MIT-licensed 60fps interactive Three.js/R3F GLSL shaders (Iridescent Liquid Silk and 360° Volumetric Aurora Skybox) with live parameter preview.
 
 ## Noise & Procedural Generation
 
